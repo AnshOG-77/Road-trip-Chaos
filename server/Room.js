@@ -781,4 +781,4 @@ export class Room {
   destroy() {
     this.world.free();
   }
-}
+            }
